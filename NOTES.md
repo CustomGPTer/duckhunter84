@@ -1,10 +1,9 @@
-**Duck Hunter '84 1.0.1**
+Duck Hunter '84 1.0.2
 
-- Fixed a crash when opening the pause card.
-- Music comes back after quitting or restarting from the pause card.
-- Every Magazine upgrade now adds a shell (level 2 used to add none).
-- Wi-Fi hunts: each phone is told its own seat, and two phones on the same name are told apart.
-- Smoother night levels and banners, no cut-off clouds, and the cancel hint no longer covers the hit tracker.
-- The result card's stars always match the level, and pass and play counts every hunter's statistics.
+- Clay rounds no longer stall when a clay is missed, and boss minions and escapes are counted once each.
+- Accuracy now counts shells that hit something. Your existing totals are kept, and accuracy starts fresh from this version.
+- Pass and Play gives both players the same launches, and the guest phone keeps up in Wi-Fi games.
+- Shots land where you lift your finger, and hidden power buttons no longer fire a shell.
+- The shop checks you have room before it takes your coins, and menus fit smaller screens.
 
-Needs Android 10 or later. No adverts, no tracking, nothing to buy. Official page: https://torusapps.com/duckhunter84/
+Installs over the earlier version and keeps everything.
