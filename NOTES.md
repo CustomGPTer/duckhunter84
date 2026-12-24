@@ -1,9 +1,17 @@
-Duck Hunter '84 1.0.2
+## Duck Hunter '84 1.0.3
 
-- Clay rounds no longer stall when a clay is missed, and boss minions and escapes are counted once each.
-- Accuracy now counts shells that hit something. Your existing totals are kept, and accuracy starts fresh from this version.
-- Pass and Play gives both players the same launches, and the guest phone keeps up in Wi-Fi games.
-- Shots land where you lift your finger, and hidden power buttons no longer fire a shell.
-- The shop checks you have room before it takes your coins, and menus fit smaller screens.
+The music plays all the way through a hunt again, and the hunts are fairer.
 
-Installs over the earlier version and keeps everything.
+- **Music.** The tune used to stop for good after the first jingle. It now carries on from where it was.
+- **Goose levels** 3-4, 5-4 and 6-4 can be won with the starting gun.
+- **Endless** gives enough shells for every wave, shows your lives beside the wave number, and moves on from the world you started in.
+- **Doves** left on their own no longer hold up the flight.
+- **Daily Hunt** flies the same birds for everyone on the same day.
+- **Clays** stay in the picture and finish their fall.
+- **Scores and streaks.** Wounding shots and doubles count properly, shooting a badge isn't a miss, and coins only show when you earn them.
+- **Replays** pick the better of two close shots.
+- **Names** can have accented letters. Storms have thunder.
+
+Your coins, guns, stars and scores are kept. No new permissions.
+
+Download DuckHunter84.apk below, or from https://torusapps.com/duckhunter84/
